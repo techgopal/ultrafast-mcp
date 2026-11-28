@@ -132,7 +132,7 @@ opentelemetry_sdk = { version = "0.32", features = ["rt-tokio"] }
 opentelemetry-jaeger = { version = "0.22", features = ["rt-tokio"] }
 opentelemetry-prometheus = "0.32"
 opentelemetry-otlp = { version = "0.32", features = ["grpc-tonic", "tokio"] }
-tracing-opentelemetry = "0.33"
+tracing-opentelemetry = "0.34"
 metrics = "0.24"
 metrics-exporter-prometheus = "0.18"
 sysinfo = "0.39"
