@@ -68,7 +68,7 @@ jobs:
         key: rust-${{ runner.os }}-${{ hashFiles('**/Cargo.lock') }}
 
     - name: Cache dependencies
-      uses: Swatinem/rust-cache@779680da715d629ac1d338a641029a2f4372abb5 # v2.8.2
+      uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
       with:
         key: pr-${{ runner.os }}-${{ hashFiles('**/Cargo.lock') }}
         cache-on-failure: true
